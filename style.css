@@ -1,0 +1,198 @@
+body {
+  background-color: rgba(128, 128, 128, 0.9);
+}
+ul {
+  display: flex;
+  list-style: none;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  margin-top: auto;
+}
+.h1s {
+  font-family: "Courier New", Courier, monospace;
+  text-align: center;
+  font-size: 2.5em;
+  color: rgba(255, 253, 253, 1);
+  filter: drop-shadow(5px 0 0 black);
+}
+li {
+  margin-top: 25px;
+  margin-left: 10vw;
+  margin-right: auto;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2em;
+  opacity: 1;
+}
+li:hover{
+  text-shadow: 1.1px 0 0 black;
+  filter: drop-shadow(5px 1px 30px whitesmoke);
+}
+li a {
+  color: rgb(5, 5, 5);
+  font-weight: 600;
+}
+nav {
+  display: flex;
+}
+.than-web{
+  max-width: 40em;
+}
+.img-logo {
+  width: 50px;
+  height: 50px;
+  margin-top: 10px;
+  margin-left: 15px;
+  border-radius: 5px;
+  position: relative;
+  opacity: 0.8;
+}
+.dau-trang {
+  width: 100vw;
+  margin-left: 0;
+  background: rgba(128, 128, 128, 0.915);
+}
+#home{
+  text-decoration: underline;
+  color: rgb(240, 238, 238);
+}
+a {
+  text-decoration: none;
+  filter: none;
+  opacity: 1;
+}
+a:hover {
+  transform: rotate(45deg);
+  filter: drop-shadow(5px 1px 30px whitesmoke);
+}
+.than-web{
+  background: #000000cb;
+  width: 75%;
+  height: 13em;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 8rem;
+  color: rgba(255, 255, 255, 0.603);
+  font-size: 0.9em;
+  border-radius: 5px;
+  filter: drop-shadow(10px 0 20px whitesmoke);
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#iam{
+  margin-left: 260px;
+  padding-top: 45px;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color: rgba(217, 255, 0, 0.677);
+  text-decoration: underline;
+  text-align: center;
+  z-index: 1;
+  position: absolute;
+  letter-spacing: 1.5px;
+}
+#name{
+  font-style: italic;
+  margin-top: 50px;
+  margin-left: 95px;
+  padding-top: 35px;
+  font-size: 17px; 
+}
+#name strong{
+  filter: drop-shadow(3px 0 3px whitesmoke);
+  font-family: 'pattaya';
+}
+.gioi-thieu{
+  margin-left: 5px;
+  display: inline;
+  text-align: center;
+}
+#cuoi-trang{
+  background: rgba(128, 128, 128, 0.915);
+  width: 100vw;
+  height: 2.5em;
+  position: absolute;
+  bottom: 0;
+}
+.hello{
+  display: flex;
+}
+.tick{
+  z-index: 2;
+  position: absolute;
+  padding-top: 2px;
+}
+.avt-adm{
+  margin-top: 20px;
+  margin-left: 15px;
+  z-index: 3;
+  border-radius: 50%;
+  filter: drop-shadow(2px 0 10px white);
+}
+#snow{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none; /* Không chặn thao tác chuột */
+  z-index: 9999;
+}
+.mxh{
+  margin-top: 5px;
+  opacity: 0.9;
+  display: flex;
+  font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  color:rgb(14, 14, 14);
+}
+.fb-home{
+  margin-right: auto;
+  margin-left: auto;
+  margin-top: auto;
+  margin-right: auto;
+  background: #1814e3;
+  background: linear-gradient(90deg, rgb(45, 42, 238) 0%, rgb(73, 124, 234) 100%);
+  padding: 5px;
+  border-radius: 5px;
+  border: 3px solid white;
+}
+.x-home{
+  margin-right: auto;
+  margin-left: auto;
+  margin-top: auto;
+  margin-right: auto;
+  background: #14d9e3;
+  background: linear-gradient(90deg, rgba(20, 217, 227, 1) 12%, rgba(12, 195, 232, 1) 100%);
+  padding: 5px;
+  border-radius: 5px;
+  border: 3px solid white;
+}
+.itg-home{
+  margin-right: auto;
+  margin-left: auto;
+  margin-top: auto;
+  margin-right: auto;
+  background: #902a9b;
+  background: linear-gradient(90deg, rgba(144, 42, 155, 1) 0%, rgba(250, 40, 43, 1) 50%, rgba(237, 221, 83, 1) 100%);
+  padding: 5px;
+  border-radius: 5px;
+  border: 3px solid white;
+}
+.discord-home{
+  margin-right: auto;
+  margin-left: auto;
+  margin-top: auto;
+  margin-right: auto;
+  background: #541de0;
+  background: linear-gradient(90deg, rgba(57, 74, 230, 0.903) 38%, rgb(210, 56, 231) 100%);
+  padding: 5px;
+  color: white;
+  border-radius: 5px;
+  border: 3px solid white;
+}
+.mxh a{
+  color:rgb(3, 3, 3);
+}

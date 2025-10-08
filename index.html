@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+    <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>  
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <title>test</title>
+  </head>
+  <body>
+    <h1 class="h1s" data-aos="zoom-in" data-aos-duration="2000">
+      HELLO WORLD!
+    </h1>
+    <div class="dau-trang" data-aos="fade-right" data-aos-duration="1500">
+      <nav>
+        <div class="logo" data-aos="fade-right">
+          <img
+            class="img-logo"
+            src="https://f.anhmoecdn.run/CEBwpcD.gif"
+            alt="logo"
+          />
+        </div>
+        <div class="content">
+          <ul>
+            <li><a id="home" href="index.html" data-aos="fade-right" data-aos-duration="1500" data-aos-delay="500"> <i></i>Home</a></li>
+            <li><a id="about" href="#" data-aos="fade-right" data-aos-duration="1500" data-aos-delay="1000"> <i></i>About</a></li>
+            <li><a id="comment" href="#" data-aos="fade-right" data-aos-duration="1500" data-aos-delay="1500"> <i></i></i>Comment</a></li>
+            <li><a id="chatbot" href="#" data-aos="fade-right" data-aos-duration="1500" data-aos-delay="2000"> <i></i>Chatbot</a></li>
+          </ul>
+        </div>
+      </nav>
+
+    </div>
+    <main class="than-web" data-aos="flip-down" data-aos-duration="2000">
+      <div class="hello">
+        <img class="avt-adm" src="https://webprofilea12.github.io/Web_Profile_Qu-n_A12/avt_adm.png" alt="avt" width="140px" height="140px"  data-aos="zoom-in" data-aos-duration="3000" data-aos-delay="400">
+        <div class="gioi-thieu"></div>
+          <p id="name" data-aos="fade-left" data-aos-duration="2000">
+            <strong>Nguyễn Minh Quân</strong>  <img class="tick" alt="tick" src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Twitter_Verified_Badge.svg/512px-Twitter_Verified_Badge.svg.png" width="17px">
+          </p>
+          <p id="iam" data-aos="fade-right" data-aos-duration="3000">
+            - I'am -
+          </p>
+        </div>
+      </div>
+    </main>
+    <div id="cuoi-trang">
+      <div class="mxh">
+        <div class="fb-home">
+          <a id="facebook" href=""><i class="fa-brands fa-facebook"></i>&nbsp Facebook</a>
+        </div>
+        <div class="itg-home">
+          <a id="instagram" href=""><i class="fa-brands fa-square-instagram"></i>&nbsp Instagram</a> 
+        </div>
+        <div class="x-home">
+          <a id="twitter" href=""><i class="fa-brands fa-square-twitter"></i>&nbsp Twitter</a> 
+        </div>
+        <div class="discord-home">
+          <a id="discord" href=""><i class="fa-brands fa-discord"></i>&nbsp Discord</a> 
+        </div>
+      </div>
+    </div>
+    <canvas id="snow"></canvas>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script>
+    const canvas = document.getElementById('snow');
+    const ctx = canvas.getContext('2d');
+
+    let w = window.innerWidth;
+    let h = window.innerHeight;
+    canvas.width = w;
+    canvas.height = h;
+
+    const numFlakes = 150;
+    const flakes = [];
+
+    for (let i = 0; i < numFlakes; i++) {
+      flakes.push({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        r: Math.random() * 2 + 1, // bán kính bông tuyết
+        d: Math.random() + 1// mật độ
+      });
+    }
+
+    function drawFlakes() {
+      ctx.clearRect(0, 0, w, h);
+      ctx.fillStyle = "rgba(255, 255, 255, 0.8)";
+      ctx.beginPath();
+      for (let i = 0; i < numFlakes; i++) {
+        const f = flakes[i];
+        ctx.moveTo(f.x, f.y);
+        ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2, true);
+      }
+      ctx.fill();
+      moveFlakes();
+    }
+
+    let angle = 0;
+    function moveFlakes() {
+      angle += 0.01;
+      for (let i = 0; i < numFlakes; i++) {
+        const f = flakes[i];
+        f.y += Math.pow(f.d, 2) + 1;
+        f.x += Math.sin(angle) * 2;
+
+        // Khi rơi ra khỏi màn hình -> xuất hiện lại ở trên
+        if (f.y > h) {
+          flakes[i] = { x: Math.random() * w, y: 0, r: f.r, d: f.d };
+        }
+      }
+    }
+
+    function animateSnow() {
+      drawFlakes();
+      requestAnimationFrame(animateSnow);
+    }
+
+    animateSnow();
+
+    window.addEventListener("resize", () => {
+      w = window.innerWidth;
+      h = window.innerHeight;
+      canvas.width = w;
+      canvas.height = h;
+    });
+  </script>
+  </body>
+</html>
